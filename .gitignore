@@ -1,0 +1,14 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.log
+
+# Node (if installers are vendored into a repo)
+node_modules/
+
+# Local test artifacts
+test-output/
